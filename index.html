@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <style>
+    .name img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .ordering {
+      background-color: rgb(22, 88, 162);
+    }
+
+    .product-card {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+
+    .relative {
+      position: relative;
+    }
+
+    .absolute {
+      position: absolute;
+    }
+
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg  sticky-top" style="background-color: #f5f5f5;">
+    <div class="container-fluid name ms-5">
+      <img src="https://images.seeklogo.com/logo-png/44/2/dominos-logo-png_seeklogo-441366.png" alt="Domios's Pizza">
+      <a class="navbar-brand text-primary fw-bold fs-2" href="#">Domino's Pizza</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 mb-lg-0 ">
+          <li class="nav-item">
+            <a class="nav-link  ms-2 fw-bold" aria-current="page" href="#">OUR MENU</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link  ms-2 fw-bold" href="#">DOMINOS STORES</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ms-2 fw-bold" href="#">GIFT CARD</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ms-2 fw-bold" href="#">CORPORATE ENQUIRY</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link ms-2 fw-bold" href="#">CONTACT</a>
+          </li>
+        </ul>
+        <button type="button" class="btn btn-danger">
+          Download App
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="container-fluid px-0 py-2 mt-4 ordering position-static">
+    <div class="row align-items-center mx-0">
+      <div class="col-12 col-md-6 px-md-5">
+        <h1 class="fw-bold text-white">Domino's Online Ordering</h1>
+        <h5 class="fw-semibold text-info">Yummy pizza delivered fast & fresh</h5>
+        <div>
+          <button class="btn btn-success px-4 py-3 w-45 rounded-0 fw-bold">
+            ORDER ONLINE NOW
+          </button>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 mt-2 mt-lg-0 ">
+        <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/home_body_background.png" alt=""
+          class="w-100" style="height: 500px;">
+      </div>
+    </div>
+  </div>
+  <div class="container px-5 mt-4">
+    <h1>Explore</h1>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 mt-3">
+      <div class="col">
+        <div class="card text-center p-3 h-100 rounded-0 border shadow">
+          <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/menu.png" class=" mx-auto mb-3"
+            width="45" height="65" alt="Menu">
+          <div class="card-body">
+            <h5 class="card-title">OUR MENU</h5>
+            <p class="card-text">Explore our range of delicious Pizzas,delivered in 30 minutes!</p>
+            <hr>
+            <a href="" class="fw-bold text-decoration-none text-danger">Discover Pizza</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card text-center p-3 h-100 rounded-0 border">
+          <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/store.png" class="mx-auto mb-3"
+            width="45" height="65" alt="NEARBY STORE">
+          <div class="card-body">
+            <h5 class="card-title">NEARBY STORE</h5>
+            <p class="card-text">Find a Domino's Pizza restaurant near you</p>
+            <hr>
+            <a href="" class="fw-bold text-decoration-none text-danger">Find DOMINO'S STORE</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card text-center p-3 h-100 rounded-0 border">
+          <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/birthday.png" class="mx-auto mb-3"
+            width="45" height="65" alt="BIRTHDAY PARTY">
+          <div class="card-body">
+            <h5 class="card-title">BIRTHDAY PARTY</h5>
+            <p class="card-text">Celebrate the joy of birthday with fresh & Hot pizzas</p>
+            <hr>
+            <a href="" class="fw-bold text-decoration-none text-danger">BOOK NOW</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card text-center p-3 h-80 rounded-0 border">
+          <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/catering.png" class="mx-auto mb-3"
+            width="45" height="65" alt="CATERING">
+          <div class="card-body">
+            <h5 class="card-title">CATERING</h5>
+            <p class="card-text">Live Domino's Kitchen for weddings / corporate events</p>
+            <hr>
+            <a href="" class="fw-bold text-decoration-none text-danger">BOOK NOW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container-fluid px-0 py-2 bg-body-tertiary mt-4">
+    <div class="row align-items-center mx-0">
+      <div class="col-12 col-lg-6 mt-2 ">
+        <img src="https://www.dominos.co.in/brand-jfl-discovery-ui/public/dist/appImg.png" class="image-fluid w-100"
+          alt="">
+      </div>
+      <div class="col-12 col-lg-6 px-3 px-md-5">
+        <h1 class="fw-bold text-dark">Unlock Exclusive Offers</h1>
+        <h5 class="fw-semibold text-muted">For lightning fast ordering experience download the Domino's App</h5>
+
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="#" class="btn btn-dark d-flex align-items-center gap-2 px-3 py-2 ">
+            <i class="fa-brands fa-google-play fs-3"></i>
+            <div class="text-start">
+              <small class="d-block">GET IT ON</small>
+              <h5 class="mb-0">Google Play</h5>
+            </div>
+          </a>
+          <a href="#" class="btn btn-dark d-flex align-items-center gap-2 px-3 py-2 ">
+            <i class="fa-brands fa-apple fs-3"></i>
+            <div class="text-start">
+              <small class="d-block">Download on the</small>
+              <h5 class="mb-0">APP STORE</h5>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container px-3 px-lg-5 mt-4">
+    <h1>OUR MENU</h1>
+
+    <div class="row row-cols-1 row-cols-lg-2 g-4">
+
+      <!-- Card 1 -->
+      <div class="col">
+        <div class="card position-relative overflow-hidden rounded-3 h-100">
+          <div class="position-relative">
+            <img
+              src="https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/a7639cde-da2a-41b9-a1b2-425e446dba02_HomeProductV1.webp"
+              class="card-img-top w-100" alt="Dominoid-margherita">
+
+            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-white"
+              style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+              <h5 class="fw-bold mb-2">
+                <i class="fa-solid fa-circle-dot text-success"></i>
+                Dominoid - Margherita
+              </h5>
+              <p class="mb-0 small">
+                Molten mozzarella, tangy tomato sauce a crispy pan crust base.
+                Simple, cheesy, chef's classic.
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center p-3 bg-dark text-white">
+            <div>
+              <h5 class="fw-bold mb-1">
+                ₹119
+                <del class="text-secondary fs-6">₹139</del>
+                <span class="bg-success text-white fs-6 px-1">Save ₹20</span>
+              </h5>
+              <small class="fw-bold">2 Slices | Signature Pan</small>
+            </div>
+            <button class="btn btn-danger fw-bold px-3 py-3">
+              Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col">
+        <div class="card position-relative overflow-hidden rounded-3 h-100">
+          <div class="position-relative">
+            <img
+              src="https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/5e7b1ee7-8927-48f6-9191-75adbd927378_peppypaneersidejpgFull2x2702.webp"
+              class="card-img-top w-100" alt="Peppy Paneer">
+
+            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-white"
+              style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+              <h5 class="fw-bold mb-2">
+                <i class="fa-solid fa-circle-dot text-success"></i>
+                Dominoid - Margherita
+              </h5>
+              <p class="mb-0 small">
+                Molten mozzarella, tangy tomato sauce a crispy pan crust base.
+                Simple, cheesy, chef's classic.
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center p-3 bg-dark text-white">
+            <div>
+              <h5 class="fw-bold mb-1">
+                ₹119
+                <del class="text-secondary fs-6">₹139</del>
+                <span class="bg-success text-white fs-6 px-1">Save ₹20</span>
+              </h5>
+              <small class="fw-bold">2 Slices | Signature Pan</small>
+            </div>
+            <button class="btn btn-danger fw-bold px-3 py-3">
+              Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col">
+        <div class="card position-relative overflow-hidden rounded-3 h-100">
+          <div class="position-relative">
+            <img
+              src="https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/5b11bb1c-3eef-4f9f-a75b-aa7ece45c44d_farmhousesidejpgFull2x2702.webp"
+              class="card-img-top w-100" alt="Farmhouse">
+
+            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-white"
+              style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+              <h5 class="fw-bold mb-2">
+                <i class="fa-solid fa-circle-dot text-success"></i>
+                Dominoid - Margherita
+              </h5>
+              <p class="mb-0 small">
+                Molten mozzarella, tangy tomato sauce a crispy pan crust base.
+                Simple, cheesy, chef's classic.
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center p-3 bg-dark text-white">
+            <div>
+              <h5 class="fw-bold mb-1">
+                ₹119
+                <del class="text-secondary fs-6">₹139</del>
+                <span class="bg-success text-white fs-6 px-1">Save ₹20</span>
+              </h5>
+              <small class="fw-bold">2 Slices | Signature Pan</small>
+            </div>
+            <button class="btn btn-danger fw-bold px-3 py-3">
+              Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col">
+        <div class="card position-relative overflow-hidden rounded-3 h-100">
+          <div class="position-relative">
+            <img
+              src="https://images.dominos.co.in/nextgen-catalog/media/prod/Dominos/HomeProductV1/0c69c657-12b7-4945-a045-91e52588e215_veggieparadisesidejpgFull2x2702.webp"
+              class="card-img-top w-100" alt="Veggie Paradise">
+
+            <div class="position-absolute bottom-0 start-0 w-100 p-3 text-white"
+              style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+              <h5 class="fw-bold mb-2">
+                <i class="fa-solid fa-circle-dot text-success"></i>
+                Dominoid - Margherita
+              </h5>
+              <p class="mb-0 small">
+                Molten mozzarella, tangy tomato sauce a crispy pan crust base.
+                Simple, cheesy, chef's classic.
+              </p>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center p-3 bg-dark text-white">
+            <div>
+              <h5 class="fw-bold mb-1">
+                ₹119
+                <del class="text-secondary fs-6">₹139</del>
+                <span class="bg-success text-white fs-6 px-1">Save ₹20</span>
+              </h5>
+              <small class="fw-bold">2 Slices | Signature Pan</small>
+            </div>
+            <button class="btn btn-danger fw-bold px-3 py-3">
+              Order Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="p-3 text-white mt-4 mb-4" style="background-color: rgb(42, 49, 66);">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6">
+        <div class="col">
+          <h5>MENU</h5>
+          <div>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Veg-Pizza</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Non Veg-Pizza</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Big Big Pizza</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Cheese Burst Pizza</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Beverages</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Pizza Mania</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Garlic Bread & Dipss</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <h5>COMPANY</h5>
+          <div>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Investor</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <h5>PIZZA RESTAURANTS</h5>
+          <div>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Restaurants Near Me</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Pizza Near Me</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Food Near Me</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Food Delivery</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Italian Food</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Order Food Online</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <h5>ABOUT</h5>
+          <div>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Gift Card Balance Enquiry</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Virtual Pizza Party</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">E-Gift Vouchers</a>
+          </div>
+        </div>
+
+        <div class="col">
+          <h5>ABOUT</h5>
+          <div>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Terms & Conditions</a>
+            <a class="text-decoration-none text-white d-block mb-2" href="">Privacy Policy</a>
+          </div>
+        </div>
+
+        <div class="p-3" style="background-color: rgb(42, 49, 66);">
+          <h5 class="text-white fw-bold mb-4">SOCIAL MEDIA</h5>
+          <div class="d-flex align-items-center gap-4 mb-4">
+            <a href="#" class="text-white fs-3"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="text-white fs-3"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="text-white fs-3"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="text-white fs-3"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+          <div class="text-center" style="width: 185px;">
+            <div class="bg-danger text-white fw-bold py-2">
+              HELLO DOMINO'S
+            </div>
+            <div class="text-white fw-bold py-2" style="background-color: #07558c;">
+              1800 208 1234
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center">
+        <p class="mb-0">All Rights Reserved. Copyright <i class="fa-regular fa-copyright"></i> Jubilant FoodWorks Ltd.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
